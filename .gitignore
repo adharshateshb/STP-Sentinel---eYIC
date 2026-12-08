@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs and exported sessions
+*.log
+stp_sentinel_*.csv
+*.xlsx
+
+# Build artefacts
+build/
+.vscode/
+.DS_Store
+Thumbs.db
